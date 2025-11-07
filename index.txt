@@ -1,0 +1,130 @@
+function Header()
+{
+    return (
+        <>
+        <table border="0" width="100%">
+        <tr>
+        <th>HOME</th>
+        <th>ADMISSION</th>
+        <th>DEPARTMENT</th>
+        <th>CONTACTS</th>
+        </tr>
+        </table>
+        <hr/>
+        </>
+    )
+}
+export default Header;
+
+Section .js 
+
+
+function Section()
+{
+    return ( 
+        <>
+        <h1 align="center">WELCOME TO SDM POLYTECHNIC,</h1><br/>
+        <h2 align="center">UJIRE, 574240</h2>
+        <table  align="center" borde="0" width="100">
+        <tr>
+        <td>
+        <img src="sdmpimg.jpg" height="400" width="350" alt="clg img"/>
+        </td>
+        <td>
+        <h3><i>Information about SDMP:</i></h3>
+        <pre>
+SDM Polytechnic Ujire, established in 2008, is an institution managed by the <br/>
+SDM Educational Society, offering diploma courses in Civil, Computer Science, <br/>
+Electronics & Communication, and Mechanical Engineering. <br/>
+The college is located in Ujire, Karnataka, at the foothills of the Western Ghats.<br/>
+It's part of the larger SDM Educational Society, which runs 56 educational institutions.<br/>
+The college is recognized for its unique initiatives in cultural and sports activities <br/>
+and is known for its early implementation of the National Education Policy (NEP). <br/>
+Key Aspects of SDM Polytechnic Ujire:<br/>
+Management: Managed by the SDM Educational Society, Ujire. <br/>
+Diploma Courses: Offers 3-year diploma courses in Civil, Computer Science,<br/>
+Electronics & Communication, and Mechanical Engineering. <br/>
+Location: Situated in Ujire, at the foothills of the Western Ghats. <br/>
+Unique Initiatives: Known for cultural and sports initiatives, and early implementation <br/>
+of the National Education Policy (NEP). <br/>
+Research: Recognized center for research programs affiliated with Mangalore University, <br/>
+Tumkur University, and Kannada University Hampi. <br/>
+Autonomous Status: SDM College, Ujire, is an autonomous college under Mangalore University, <br/>
+according to Wikipedia. <br/>
+Library: The library is automated with an in-house developed software and offers a wide range <br/>
+of books for students. <br/>
+Departments: SDM Polytechnic has departments for Civil, Computer Science, Electronics & <br/> 
+Communication, and Mechanical Engineering. <br/>
+Campus Life: Provides facilities like a library, and various extracurricular activities. <br/>
+        </pre>
+        </td>
+        </tr>
+        </table>
+        </>
+    );
+}
+export default Section;
+
+Footer.js
+
+
+function Footer()
+{
+    return (
+        <>
+        <hr/>
+        <h3><u>Image Gallery</u></h3>
+        <table width="100%">
+        <tr>
+        <td><img src="sdmp1.jpg" width="450" heigth="150"/></td>
+        <td><img src="sdmp2.jpg" width="450" heigth="150"/></td>
+        <td><img src="sdmp3.jpg" width="450" heigth="150"/></td>
+        </tr>
+        <tr>
+        <td><img src="sdmp4.jpg" width="450" heigth="150"/></td>
+        <td><img src="sdmp5.jpg" width="450" heigth="150"/></td>
+        <td><img src="sdmp6.jpg" width="450" heigth="150"/></td>
+        </tr>
+        </table>
+        <hr/>
+        <table border="0" width="1000">
+        <tr>
+        <th align="center">Contacts</th>
+        <th align="center">Quick links</th>
+        <th align="center">Also Explore</th>
+        </tr>
+        <tr>
+            <td align="center">phone: 082562 36600</td>
+            <td align="center">Student Space</td>
+            <td align="center">Collage magzine</td>
+        </tr>
+        <tr>
+            <td align="center">SDM Education Society</td>
+            <td align="center">About Us</td>
+            <td align="center">Gallery</td>
+        </tr>
+        <tr>
+            <td align="center">Ujire-574240</td>
+            <td align="center">Alumni</td>
+            <td align="center">Video clip</td>
+        </tr>
+        </table>
+        copywrite@shreshtayr
+        </>
+    );
+}
+export default Footer;
+
+index.js
+
+
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import Header from './Header';
+import Section from './Section';
+import Footer from './Footer';
+const root=ReactDOM.createRoot(document.getElementById("root"));
+root.render(<> <Header /> <Section /> <Footer /> </>);
+
+
+
